@@ -1,0 +1,2 @@
+- [http://www.lshift.net/blog/2011/04/30/using-the-syntax-tree-in-go/](http://www.lshift.net/blog/2011/04/30/using-the-syntax-tree-in-go/)
+- [https://gist.github.com/cxwangyi/e1887879dcaa750e5469](https://gist.github.com/cxwangyi/e1887879dcaa750e5469)
