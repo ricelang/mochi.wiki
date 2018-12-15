@@ -1,3 +1,5 @@
 - https://gitlab.com/sifoo/snigl
 - https://github.com/cyrus-/relit
 - http://plzoo.andrej.com/
+- https://github.com/rui314/minilisp
+- https://github.com/rui314/9cc
