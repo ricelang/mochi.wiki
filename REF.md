@@ -5,3 +5,4 @@
 - https://github.com/rui314/9cc
 
 - Simple logistic language in Python: https://git.kyleperik.com/kyle/judo
+- https://github.com/marcopennekamp/lore
