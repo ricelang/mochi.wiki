@@ -7,3 +7,4 @@
 - Simple logistic language in Python: https://git.kyleperik.com/kyle/judo
 - https://github.com/marcopennekamp/lore
 - https://bitbucket.org/YellowApple/otpcl/src/577343fb49ca?at=master TCL Flavor erlang
+- https://github.com/mmcloughlin/avo Generate x86 Assembly with Go
