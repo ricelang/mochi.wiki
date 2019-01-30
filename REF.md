@@ -8,3 +8,4 @@
 - https://github.com/marcopennekamp/lore
 - https://bitbucket.org/YellowApple/otpcl/src/577343fb49ca?at=master TCL Flavor erlang
 - https://github.com/mmcloughlin/avo Generate x86 Assembly with Go
+- https://github.com/unixdj/forego forth in go
